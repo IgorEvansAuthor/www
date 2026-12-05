@@ -15,7 +15,7 @@
       "“Ideal for someone with a typical layman's knowledge of ancient Greek language and culture.”|@notaplant.bsky.social",
       "“It was an ok read, I guess. I liked all the killing, but why did he have to make those Greeks so gay?”|@the_real_greco_roamer",
       "“Amazing. Not only did it teach me ancient Greek, I now have the power of telekinesis!”|@psycho_warden",
-      "“This is anti-entertaining: it felt very like reading a work of philosophy, or a religious text.”|@FatherMulcahey@hachyderm.io"
+      "“This is anti-entertaining: it felt very like reading a work of philosophy, or a religious text.”|@FatherMulcahy@hachyderm.io"
      ];
 
     const quoteBox = document.getElementById('quote-box');
